@@ -633,21 +633,6 @@ git push origin feature/NewFeature
 
 ---
 
-# 📜 License
-
-This project is released under the **MIT License**.
-
-You are free to:
-
-- Use
-- Modify
-- Extend
-- Distribute
-
-for personal, academic, or commercial purposes.
-
----
-
 <div align="center">
 
 ## ⭐ If you found this project useful, please consider giving it a Star!
