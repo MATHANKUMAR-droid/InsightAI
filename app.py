@@ -1,5 +1,5 @@
 """
-InsightAI — AI-Powered Business Intelligence & Automated Data Analytics Platform
+InsightAI — AI-Powered Business Intelligence & Automated Data Analytics Platform vvvv
 ==================================================================================
 Main Streamlit application. Orchestrates the multi-agent pipeline:
 
